@@ -4,6 +4,6 @@ Welcome to the TerrarAI wiki!
 
 ## [Installation](https://github.com/dkoleber/TerrarAI/wiki/Installation)
 
-Using the Platform
+## [Using the Platform](https://github.com/dkoleber/TerrarAI/wiki/Using-the-Platform)
 
-Release Schedule
+## [Release Schedule](https://github.com/dkoleber/TerrarAI/wiki/Release-Schedule)
