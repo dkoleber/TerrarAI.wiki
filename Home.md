@@ -1,8 +1,10 @@
 Welcome to the TerrarAI wiki!
 
-Pages:
+# Pages:
 
-Installation
+## [How TerrarAI Works](https://github.com/dkoleber/TerrarAI/wiki/How-TerrarAI-Works)
+
+## [Installation](https://github.com/dkoleber/TerrarAI/wiki/Installation)
 
 Using the Platform
 
