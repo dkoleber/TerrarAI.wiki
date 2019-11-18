@@ -1,5 +1,3 @@
-Welcome to the TerrarAI wiki!
-
 ## [How TerrarAI Works](https://github.com/dkoleber/TerrarAI/wiki/How-TerrarAI-Works)
 
 ## [Installation](https://github.com/dkoleber/TerrarAI/wiki/Installation)
