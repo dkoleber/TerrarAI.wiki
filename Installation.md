@@ -42,4 +42,6 @@ This is required since we need to be able to compile the TerrarAI mod from tModL
 
 On Windows10, this is located at `C:\Users\<user>\Documents\My Games\Terraria\ModLoader\Mod Sources`
 
-## 3) Build the TerrarAI mod.
+## 3) Build the TerrarAI mod
+
+This is done in tModLoader's 'Mod Sources' submenu.
