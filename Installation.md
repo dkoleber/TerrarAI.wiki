@@ -28,6 +28,10 @@ This installs on top of Terraria. Get it [here](https://tmodloader.net/)
 
 The .5 is pretty arbitrary as I'm not sure what version of .NET tModLoader requires.
 
+## 7) Cheat Engine
+
+Get that [here](https://www.cheatengine.org/)
+
 # Installation
 
 ## 1) Configure tModLoader for developer mode.
