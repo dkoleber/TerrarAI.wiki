@@ -30,7 +30,7 @@ The .5 is pretty arbitrary as I'm not sure what version of .NET tModLoader requi
 
 ## 7) Cheat Engine
 
-Get that [here](https://www.cheatengine.org/)
+Get it [here](https://www.cheatengine.org/)
 
 # Installation
 
