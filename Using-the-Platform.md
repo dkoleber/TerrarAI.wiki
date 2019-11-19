@@ -18,7 +18,7 @@ The ActionManager provides the interface for the action set that is available to
 
 The StateListener provides the interface to retrieve game state information from the game.
 
-### `class WorldConfigurer` from `python/WorldConfiguration.py
+### `class WorldConfigurer` from `python/WorldConfiguration.py`
 
 The WorldConfigurer provides an interface to enter and exit a world by player and world name, as well as methods to configure the game state.
 
