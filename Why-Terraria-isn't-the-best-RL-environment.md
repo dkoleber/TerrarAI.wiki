@@ -54,4 +54,4 @@ Yes, if the following conditions are met:
 * There is a way to virtualize multiple instances of Terraria and their respective servers (possible, but requires increased compute power)
 * There is an efficient way to send input to the Terraria instances.
 
-It is unlikely that the amount of work required to jump through those hoops to enable sufficient training requirements will be worth the results of being able to train RL in this environment.
+It is unlikely that the amount of work required to jump through those hoops to enable sufficient training requirements will be worth the results of being able to train an RL agent in this environment.
