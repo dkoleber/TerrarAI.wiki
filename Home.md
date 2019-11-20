@@ -5,3 +5,5 @@
 ## [Using the Platform](https://github.com/dkoleber/TerrarAI/wiki/Using-the-Platform)
 
 ## [Release Schedule](https://github.com/dkoleber/TerrarAI/wiki/Release-Schedule)
+
+## [Why Terraria Isn't the Best RL Environment](https://github.com/dkoleber/TerrarAI/wiki/Why-Terraria-isn't-the-best-RL-environment)
